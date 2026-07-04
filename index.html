@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Персональный стилист: разбор гардероба, персональный шопинг, капсула под ключ и образы для важных событий."
+    />
+    <title>Персональный стилист</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Главная навигация">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="На главную">Персональный стилист</a>
+        <div class="nav-links" aria-label="Разделы сайта">
+          <a href="#services">Услуги</a>
+          <a href="#about">Обо мне</a>
+          <a href="#contact">Контакты</a>
+        </div>
+        <a class="nav-cta" href="https://t.me/brilliantik_a" target="_blank" rel="noopener">
+          Записаться
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-reveal" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Персональный стилист для вашего уверенного образа</h1>
+          <p>
+            Создаю стильный и функциональный гардероб, который работает на вас
+            каждый день, подчеркивает индивидуальность и легко собирается в образы.
+          </p>
+          <a class="button primary" href="https://t.me/brilliantik_a" target="_blank" rel="noopener">
+            Записаться на консультацию
+          </a>
+        </div>
+        <div class="hero-media" aria-label="Элегантный образ в нейтральных оттенках">
+          <img
+            src="assets/fashion.jpg"
+            alt="Женщина в элегантном светлом костюме"
+          />
+        </div>
+      </section>
+
+      <section class="services section-reveal" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <span>Услуги</span>
+          <h2 id="services-title">Решения для вашего идеального гардероба</h2>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <img
+              src="assets/wardrobe.jpg"
+              alt="Одежда в нейтральной палитре на рейле"
+            />
+            <div class="service-content">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 7.5v-.8a2.8 2.8 0 1 1 5.2 1.45L12 12 6.8 8.15A2.8 2.8 0 1 1 12 6.7" />
+                <path d="M4.5 20.5h15" />
+                <path d="M12 12v8.5" />
+              </svg>
+              <h3>Разбор гардероба</h3>
+              <p>Проведу ревизию, помогу оставить лучшее и составить новые актуальные сочетания.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="assets/shopping.jpg"
+              alt="Сумка, туфли и одежда для персонального шопинга"
+            />
+            <div class="service-content">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6.5 8.5h11l1 12h-13l1-12Z" />
+                <path d="M9 8.5a3 3 0 0 1 6 0" />
+              </svg>
+              <h3>Персональный шопинг</h3>
+              <p>Подберу вещи, которые подходят фигуре, стилю жизни, бюджету и уже существующему гардеробу.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="assets/capsule.jpg"
+              alt="Капсульный гардероб на вешалках"
+            />
+            <div class="service-content">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.5 5.5h15v15h-15z" />
+                <path d="M12 5.5v15" />
+                <path d="M8 10h8" />
+              </svg>
+              <h3>Капсула под ключ</h3>
+              <p>Соберу капсульный гардероб, в котором все сочетается между собой и подходит под ваши задачи.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="assets/event.jpg"
+              alt="Женский образ для съемки или мероприятия"
+            />
+            <div class="service-content">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12 3 2.55 5.45 5.95.9-4.3 4.25 1 6-5.2-2.85L6.8 19.6l1-6-4.3-4.25 5.95-.9L12 3Z" />
+              </svg>
+              <h3>Образы для съёмки или мероприятия</h3>
+              <p>Создам продуманные комплекты для торжеств, фотосессий, деловых встреч и особых случаев.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="assets/online.jpg"
+              alt="Ноутбук для онлайн-консультации по стилю"
+            />
+            <div class="service-content">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.5 6.5h15v10h-15z" />
+                <path d="M8 20.5h8" />
+                <path d="M12 16.5v4" />
+              </svg>
+              <h3>Онлайн-консультация</h3>
+              <p>Удобный формат консультации на любой точке мира: ответы на вопросы, рекомендации и готовые решения.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="examples section-reveal" id="examples" aria-labelledby="examples-title">
+        <div class="examples-header">
+          <div class="section-heading">
+            <span></span>
+            <h2 id="examples-title">Подберем твой стильный образ</h2>
+          </div>
+        </div>
+
+        <div class="examples-stage">
+          <div class="carousel-controls" aria-label="Переключение примеров">
+            <button class="carousel-button" type="button" data-carousel-prev aria-label="Предыдущие образы">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 5 8 12l7 7" />
+              </svg>
+            </button>
+            <button class="carousel-button" type="button" data-carousel-next aria-label="Следующие образы">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="examples-carousel" data-carousel>
+            <article class="example-card">
+              <img src="assets/01.jpg" alt="Пример спокойной капсулы в нейтральных оттенках" />
+            </article>
+            <article class="example-card">
+              <img src="assets/02.jpg" alt="Пример аксессуаров для элегантного образа" />
+            </article>
+            <article class="example-card">
+              <img src="assets/03.jpg" alt="Пример собранного гардероба для разных задач" />
+            </article>
+            <article class="example-card">
+              <img src="assets/04.jpg" alt="Пример образа для съемки или мероприятия" />
+            </article>
+            <article class="example-card">
+              <img src="assets/05.jpg" alt="Пример онлайн-подбора образов" />
+            </article>
+            <article class="example-card">
+              <img src="assets/06.jpg" alt="Пример лаконичного делового стиля" />
+            </article>
+            <article class="example-card">
+              <img src="assets/07.jpg" alt="Пример лаконичного делового стиля" />
+            </article>
+            <article class="example-card">
+              <img src="assets/08.jpg" alt="Пример лаконичного делового стиля" />
+            </article>
+            <article class="example-card">
+              <img src="assets/09.jpg" alt="Пример лаконичного делового стиля" />
+            </article>
+            <article class="example-card">
+              <img src="assets/010.jpg" alt="Пример лаконичного делового стиля" />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-reveal" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <span>Обо мне</span>
+          <h2 id="about-title">Стиль — это способ выразить себя</h2>
+          <p>
+            Я помогаю женщинам выглядеть уверенно, чувствовать себя комфортно и экономить
+            время на подборе одежды. В работе соединяю насмотренность, знание трендов и
+            понимание ваших целей.
+          </p>
+          <p>
+            Мой подход — это индивидуальность, актуальность и гардероб, который действительно
+            работает в реальной жизни.
+          </p>
+        </div>
+        <div class="about-media">
+          <img
+            src="assets/stylist.jpg"
+            alt="Портрет стилиста в лаконичном жакете"
+          />
+        </div>
+      </section>
+
+      <section class="contact section-reveal" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Контакты</h2>
+        <p>Выберите удобный способ для связи со мной</p>
+        <div class="contact-actions">
+          <a class="social-link" href="https://t.me/brilliantik_a" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m21 4.5-3.2 15.1c-.24 1.08-.88 1.34-1.78.84l-4.92-3.62-2.38 2.28c-.26.26-.48.48-.98.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.61-.2L5.32 13.22.47 11.7c-1.05-.33-1.07-1.05.22-1.56L19.67 2.8c.88-.32 1.65.2 1.33 1.7Z" />
+            </svg>
+            Telegram
+          </a>
+          <a class="social-link" href="https://www.instagram.com/brilliantik_a/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.2" cy="6.8" r="1" />
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Персональный стилист. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
